@@ -5,9 +5,7 @@ Built for the University of Utah — David Eccles School of Business MBA program
 
 ---
 
-## Live Link
-
-[Intv playbook - Prod Mgmt vC](https://coryjburk.github.io/intv-playbook-prod-mgr/)
+## **▶ Live tool:** **[Intv playbook - Prod Mgmt vC](https://coryjburk.github.io/intv-playbook-prod-mgr/)**
 
 ---
 
@@ -242,6 +240,7 @@ Confirm the file is named so Pages can serve it (rename to `index.html` for the 
 
 ## Credits
 
-Built for the **University of Utah — David Eccles School of Business** MBA program, Product Management track, in support of MBA Career Services interview preparation.
-
 The playbook runs entirely in the browser and stores all data locally. It is intended as a personal practice aid; logged scores are self-reported and meant for individual self-assessment, not formal evaluation.
+
+Developed by Cory Burk, Senior Manager, Program Management · Full-Time MBA Program · David Eccles School of Business.
+© 2026 University of Utah, David Eccles School of Business. All rights reserved.
